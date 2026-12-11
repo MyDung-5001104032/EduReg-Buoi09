@@ -37,7 +37,7 @@ namespace EduReg.Tests
                 Diem.TinhDiemTB(
                     new[] { 8.0, 6.0 },
                     new[] { 3, 2 }),
-                Is.EqualTo(7.6).Within(1e-9));
+                Is.EqualTo(7.2).Within(1e-9));
         }
 
         // TC04: Nhiều phần tử
